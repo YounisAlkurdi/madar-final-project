@@ -1,0 +1,53 @@
+.sub-title{
+  color: var(--color-primary);
+}
+.grid-btn{
+  color: var(--color-dark);
+}
+
+.courses-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+}
+
+/* ضبط الترويسة في صفحة الدورات (العنوان يمين وعدد المسارات يسار) */
+#foundation-tracks .heading-section,
+#applied-tracks .heading-section {
+  align-items: baseline;
+  margin-bottom: var(--space-4);
+}
+
+/* توحيد حجم البطاقات وتوازن النصوص داخل الشبكة */
+.card-course__header {
+  height: 104px;
+}
+
+.card-course__symbol {
+  font-size: 28px;
+}
+
+/* التجاوب (Responsive) */
+@media (max-width: 1023px) {
+  .page-intro {
+    padding-top: 32px;
+    padding-bottom: var(--space-6);
+  }
+
+  .section {
+    padding-block: var(--space-8);
+  }
+}
+
+@media (max-width: 639px) {
+  .courses-jump .btn {
+    flex: 1 1 auto;
+  }
+
+  .help-fab {
+    top: auto;
+    bottom: 20px;
+    transform: none;
+  }
+}
