@@ -1,0 +1,227 @@
+
+/* 1. LAYOUT: اللقاءات + التذكير */
+.schedule-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: var(--space-8);
+  align-items: start;
+}
+
+/* 2. بطاقة اللقاءات القادمة */
+.schedule-sessions {
+  padding: 0;
+  overflow: hidden;
+}
+
+.schedule-sessions__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  min-height: 68px;
+  padding: var(--space-3) var(--space-6);
+  background-color: var(--color-dark);
+  color: var(--bg-surface);
+}
+
+.schedule-sessions__top h2 {
+  font-size: 22px;
+}
+
+/* القائمة قابلة للتمرير */
+.sessions-list {
+  max-height: 372px;
+  overflow-y: auto;
+}
+
+.session-row {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-6);
+  padding: var(--space-6);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.session-row:last-child {
+  border-bottom: 0;
+}
+
+.session-row__time {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  width: 80px;
+  color: var(--color-primary);
+}
+
+.session-row__day {
+  font-size: 14px;
+  font-weight: var(--fw-bold);
+  line-height: 1.6;
+}
+
+.session-row__hour {
+  font-size: 24px;
+  font-weight: var(--fw-bold);
+  line-height: 1.4;
+}
+
+.session-row__content {
+  flex: 1;
+  min-width: 0;
+}
+
+/* الشارة فوق العنوان */
+.session-row__head {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: flex-start;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+}
+
+.session-row__head h3 {
+  font-size: 20px;
+}
+
+.session-row__link {
+  display: inline-block;
+  margin-top: var(--space-2);
+  font-size: 13px;
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+.session-row__link:hover {
+  text-decoration: underline;
+}
+
+/* 3. بطاقة التذكير */
+.schedule-reminder h2 {
+  margin-top: var(--space-2);
+}
+
+.schedule-reminder .sub-title {
+  display: block;
+  color: var(--color-primary);
+}
+
+.schedule-reminder > p.muted-text {
+  margin-top: var(--space-3);
+  font-size: 15px;
+}
+
+.schedule-reminder__cta {
+  margin-top: 20px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-color);
+}
+
+.schedule-reminder__cta .btn {
+  width: 100%;
+}
+
+.schedule-reminder__ask {
+  margin-top: var(--space-4);
+  text-align: center;
+}
+
+.schedule-reminder__ask a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+.schedule-reminder__ask a:hover {
+  text-decoration: underline;
+}
+
+/* 4. الجدول */
+.schedule-table-box {
+  padding: 0;
+  overflow: hidden;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+.schedule-table {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: collapse;
+  text-align: start;
+}
+
+.schedule-table caption {
+  padding: 14px var(--space-6);
+  font-size: 13px;
+  color: var(--text-secondary);
+  text-align: start;
+}
+
+.schedule-table th,
+.schedule-table td {
+  padding: 15px var(--space-6);
+  font-size: 15px;
+  text-align: start;
+}
+
+.schedule-table th {
+  background-color: var(--bg-surface-mint);
+  color: var(--color-primary);
+  font-weight: var(--fw-bold);
+}
+
+.schedule-table tbody tr {
+  border-top: 1px solid var(--border-color);
+}
+
+/* عرض الأعمدة */
+.schedule-table th:nth-child(1) { width: 18%; }
+.schedule-table th:nth-child(2) { width: 18%; }
+.schedule-table th:nth-child(3) { width: 37%; }
+
+/* الوقت بأرقام LTR (حذف هذا السطر يجعل الوقت يلتصق بيمين العمود مثل باقي الأعمدة) */
+.schedule-table td:nth-child(2) {
+  direction: ltr;
+}
+
+/* 5. RESPONSIVE */
+@media (max-width: 1023px) {
+  .schedule-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-6);
+  }
+}
+
+@media (max-width: 639px) {
+  .schedule-sessions__top {
+    padding-inline: var(--space-4);
+  }
+
+  .schedule-sessions__top h2 {
+    font-size: 20px;
+  }
+
+  .session-row {
+    flex-direction: column;
+    gap: var(--space-3);
+    padding: 20px var(--space-4);
+  }
+
+  .session-row__time {
+    flex-direction: row;
+    align-items: baseline;
+    gap: var(--space-3);
+    width: auto;
+  }
+
+  .session-row__hour {
+    font-size: 20px;
+  }
+
+  .schedule-table th,
+  .schedule-table td {
+    padding: var(--space-3) var(--space-4);
+  }
+}

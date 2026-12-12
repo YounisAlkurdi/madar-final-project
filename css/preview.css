@@ -1,0 +1,67 @@
+/* 1. LAYOUT */
+.page-intro {
+  padding: var(--space-4);
+}
+
+.page-intro .badge {
+  margin-bottom: var(--space-2);
+}
+
+.page-intro h1 {
+  margin-top: 0;
+  margin-bottom: var(--space-2);
+}
+
+.page-intro .muted-text {
+  max-width: none;
+  margin-bottom: var(--space-3);
+}
+
+.page-intro iframe {
+  display: block;
+  height: 190px;
+}
+
+/*2. DETAILS*/
+.page-intro {
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.page-intro .badge {
+  padding: 3px var(--space-2);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.page-intro h1 {
+  font-size: 18px;
+  font-weight: var(--fw-bold);
+  line-height: 1.3;
+  letter-spacing: -1px;
+}
+
+.page-intro .muted-text {
+  font-size: 13px;
+}
+
+.page-intro iframe {
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-btn);
+  background-color: var(--bg-surface);
+}
+
+/*3. RESPONSIVE */
+@media (max-width: 400px) {
+  .page-intro {
+    padding: var(--space-3);
+  }
+
+  .page-intro h1 {
+    font-size: 16px;
+  }
+
+  .page-intro iframe {
+    height: 240px;
+  }
+}

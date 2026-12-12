@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مدار — تفاصيل الدورة</title>
+  <link rel="stylesheet" href="css/shared.css" />
+  <link rel="stylesheet" href="css/course.css" />
+</head>
+<body>
+  <header class="header-site">
+    <div class="container header-site__inner">
+      <a href="index.html" target="_self" class="brand-link">
+        <span class="brand-mark" aria-hidden="true">م</span>
+        <span>
+          <span class="brand-name">مدار</span>
+          <span class="brand-tagline">مساحة لتوسيع مهاراتك</span>
+        </span>
+      </a>
+
+      <nav aria-label="التنقل الرئيسي">
+        <ul class="nav-list">
+          <li><a href="index.html" target="_self">الرئيسية</a></li>
+          <li><a href="courses.html" target="_self">الدورات</a></li>
+          <li><a href="course.html" target="_self" aria-current="page">تفاصيل الدورة</a></li>
+          <li><a href="schedule.html" target="_self">البرنامج</a></li>
+          <li><a href="contact.html" target="_self">تواصل معنا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-intro" aria-labelledby="course-title">
+      <div class="container course-layout">
+        <div class="course-main">
+          <nav class="breadcrumb" aria-label="مسار التنقل">
+            <a href="index.html" target="_self">الرئيسية</a>
+            <span aria-hidden="true">/</span>
+            <a href="courses.html" target="_self">الدورات</a>
+            <span aria-hidden="true">/</span>
+            <span>أساسيات تطوير الويب</span>
+          </nav>
+
+          <span class="badge">المسار الأساسي</span>
+          <h1 id="course-title">أساسيات تطوير الويب</h1>
+          <p class="muted-text">
+            تعلّم كيف تبني موقعًا واضحًا ومنظمًا، من هيكل الصفحة إلى آخر تفصيل.
+          </p>
+
+          <div class="card course-build">
+            <h2 id="what-you-build-title">ما الذي ستبنيه؟</h2>
+            <p class="muted-text">
+              صفحات منظمة، بطاقات مرنة، وتنقلات تعمل بين أجزاء الموقع. ستتعلّم اتخاذ قرارات واضحة واختبارها منذ اللحظة الأولى.
+            </p>
+            <ul class="course-build__list">
+              <li>كتابة محتوى HTML واضح ومنظم.</li>
+              <li>بناء تصميم يتكيّف مع مساحة الشاشة.</li>
+              <li>إعادة استخدام المكونات في أكثر من صفحة.</li>
+            </ul>
+          </div>
+        </div>
+
+        <aside class="course-sidebar" aria-label="ملخص الدورة">
+          <div class="card course-summary">
+            <span class="badge badge--warm">مقاعد محدودة</span>
+
+            <div class="course-price">
+              <span class="course-price__amount">60</span>
+              <span class="course-price__unit">دينار</span>
+            </div>
+            <p class="muted-text course-price__note">دورة تدريبية افتراضية</p>
+
+            <dl class="course-meta">
+              <div class="course-meta__row">
+                <dt>المدة</dt>
+                <dd>6 أسابيع</dd>
+              </div>
+              <div class="course-meta__row">
+                <dt>اللقاءات</dt>
+                <dd>12 لقاء</dd>
+              </div>
+              <div class="course-meta__row">
+                <dt>المستوى</dt>
+                <dd>مبتدئ</dd>
+              </div>
+            </dl>
+
+            <div class="course-actions">
+              <a href="schedule.html#week-1" target="_self" class="btn primary-btn">شاهد المواعيد</a>
+              <a href="assets/guide.pdf" target="_self" download class="btn secondary-btn">تحميل دليل الدورة</a>
+            </div>
+
+            <a href="#syllabus" target="_self" class="course-jump-link">انتقل إلى خطة التعلّم</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="syllabus" aria-labelledby="syllabus-title">
+      <div class="container">
+        <div class="heading-section">
+          <div>
+            <h2 id="syllabus-title">خطة التعلّم</h2>
+          </div>
+        </div>
+
+        <div class="syllabus-box">
+          <ol class="syllabus-list">
+            <li class="syllabus-item">
+              <span class="syllabus-item__num" aria-hidden="true">01</span>
+              <div class="syllabus-item__content">
+                <h3>بنية الصفحة</h3>
+                <p class="muted-text">عناصر HTML: النصوص، الروابط، الصور والقوائم.</p>
+              </div>
+            </li>
+
+            <li class="syllabus-item">
+              <span class="syllabus-item__num" aria-hidden="true">02</span>
+              <div class="syllabus-item__content">
+                <h3>الشكل والمساحة</h3>
+                <p class="muted-text">الألوان والخطوط والظلال وحدود العناصر.</p>
+              </div>
+            </li>
+
+            <li class="syllabus-item">
+              <span class="syllabus-item__num" aria-hidden="true">03</span>
+              <div class="syllabus-item__content">
+                <h3>ترتيب مرن</h3>
+                <p class="muted-text">Flexbox لمحاذاة العناصر داخل الصفوف.</p>
+              </div>
+            </li>
+
+            <li class="syllabus-item">
+              <span class="syllabus-item__num" aria-hidden="true">04</span>
+              <div class="syllabus-item__content">
+                <h3>المكان والتمرير</h3>
+                <p class="muted-text">Overflow وPositioning لإدارة المحتوى الطويل.</p>
+              </div>
+            </li>
+
+            <li class="syllabus-item">
+              <span class="syllabus-item__num" aria-hidden="true">05</span>
+              <div class="syllabus-item__content">
+                <h3>صفحات مترابطة</h3>
+                <p class="muted-text">التنقلات النسبية وربط الروابط بالملفات.</p>
+              </div>
+            </li>
+
+            <li class="syllabus-item">
+              <span class="syllabus-item__num" aria-hidden="true">06</span>
+              <div class="syllabus-item__content">
+                <h3>مشروع متكامل</h3>
+                <p class="muted-text">بناء صفحة كاملة باختبار التصميم قبل النشر.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="preview-section-title">
+      <div class="container">
+        <h2 id="preview-section-title">معاينة مساحة التعلّم</h2>
+        <p class="muted-text">
+          جرّب الروابط داخل الإطار ولاحظ مستوى التنقل لكل وجهة.
+        </p>
+
+        <iframe
+          class="preview-frame"
+          src="widgets/preview.html"
+          title="معاينة مساحة التعلّم الخارجية"
+          scrolling="no"
+        ></iframe>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="resources-title">
+      <div class="container">
+        <h2 id="resources-title">مصادر خارجية تكمّل رحلتك</h2>
+        <div class="resources-links">
+          <a
+            href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/a"
+            target="_blank"
+            rel="noopener"
+            class="btn secondary-btn"
+          >
+            مرجع روابط HTML (موقع خارجي — MDN) ↗
+          </a>
+          <a
+            href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Box_alignment"
+            target="_blank"
+            rel="noreferrer"
+            class="btn secondary-btn"
+          >
+            مرجع محاذاة Grid (موقع خارجي — MDN) ↗
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-site">
+    <div class="container">
+      <div class="footer-site__grid">
+        <div>
+          <h3>مدار</h3>
+          <p class="footer-site__note">
+            نتعلّم بخطوات واضحة، ونحوّل المعرفة إلى صفحات نستطيع مشاركتها. أكاديمية افتراضية لأغراض التدريب.
+          </p>
+        </div>
+
+        <div>
+          <h3>اكتشف</h3>
+          <ul>
+            <li><a href="courses.html" target="_self">كل الدورات</a></li>
+            <li><a href="schedule.html" target="_self">برنامج اللقاءات</a></li>
+            <li><a href="course.html#syllabus" target="_self">خطة التعلّم</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>روابط مفيدة</h3>
+          <ul>
+            <li><a href="assets/guide.pdf" target="_self" download>تحميل دليل الدورة</a></li>
+            <li><a href="contact.html#faq" target="_self">الأسئلة المتكررة</a></li>
+            <li><a href="contact.html" target="_self">تواصل معنا</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-site__bottom">
+        <span>مدار | مشروع نهائي HTML &amp; CSS</span>
+        <span>من الفكرة إلى صفحة متكاملة</span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="contact.html" target="_self" class="help-fab" aria-label="تواصل للمساعدة">؟</a>
+</body>
+</html>
