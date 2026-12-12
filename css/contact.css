@@ -1,0 +1,154 @@
+/* 1. LAYOUT */
+.contact-grid,
+.faq-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.contact-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+}
+
+.notice-stack {
+  position: relative;
+  height: 220px;
+  margin-bottom: 32px;
+}
+
+.notice-back,
+.notice-front {
+  position: absolute;
+  width: 440px;
+  max-width: calc(100% - 24px);
+  border-radius: 16px;
+}
+
+.notice-back {
+  inset-block-start: 24px;
+  inset-inline-start: 24px;
+  z-index: 1;
+  height: 190px;
+  padding: 132px 24px 20px;
+}
+
+.notice-front {
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  z-index: 2;
+  min-height: 150px;
+  padding: 24px;
+}
+
+/*2. DETAILS*/
+.contact-card__icon {
+  border-radius: 12px;
+  background-color: var(--bg-surface-mint);
+  color: var(--color-primary);
+  font-size: 24px;
+  font-weight: var(--fw-bold);
+}
+
+.contact-card h2 {
+  font-size: 24px;
+}
+
+.contact-card > p {
+  font-size: 16px;
+}
+
+.contact-card__link {
+  font-size: 18px;
+  font-weight: var(--fw-bold);
+  color: var(--color-primary);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.contact-card__link:hover {
+  text-decoration: underline;
+}
+
+.faq-item h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.faq-item p {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.notice-back {
+  background-color: #ef3f1e;
+  color: #ffffff;
+  font-size: 12px;
+}
+
+.notice-back span {
+  display: block;
+  font-weight: var(--fw-bold);
+}
+
+.notice-back p {
+  margin-top: 2px;
+  font-size: 12px;
+  color: #ffffff;
+}
+
+.notice-front {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-card, 0 8px 24px rgba(17, 24, 39, 0.06));
+}
+
+.notice-front h2 {
+  margin: 10px 0 6px;
+  font-size: 20px;
+}
+
+.notice-front p {
+  font-size: 13px;
+}
+
+/* 3. RESPONSIVE  */
+@media (max-width: 639px) {
+  .contact-grid,
+  .faq-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .contact-card__link {
+    font-size: 16px;
+  }
+
+  .notice-stack {
+    height: 250px;
+  }
+
+  .notice-back,
+  .notice-front {
+    padding: 20px;
+  }
+
+  .notice-back {
+    height: 218px;
+    padding-top: 150px;
+  }
+
+  .notice-front {
+    min-height: 175px;
+  }
+}
