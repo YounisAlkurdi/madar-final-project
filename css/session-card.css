@@ -1,0 +1,82 @@
+/* 1. LAYOUT */
+.page-card {
+  padding: var(--space-4);
+}
+
+.session-box {
+  padding: var(--space-4);
+}
+
+.session-box h2 {
+  margin-bottom: var(--space-2);
+}
+
+.session-box .muted-text {
+  margin-bottom: var(--space-3);
+}
+
+.session-box .btn-group {
+  gap: var(--space-2);
+}
+
+/* 2. DETAILS */
+.page-card {
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.session-box {
+  border-radius: 12px;
+}
+
+.session-box h2 {
+  font-size: 18px;
+  font-weight: var(--fw-bold);
+  line-height: 1.3;
+  letter-spacing: -1px;
+}
+
+.session-box .btn {
+  min-height: 0;
+  padding: 7px 10px;
+  font-size: 12px;
+  line-height: 1.7;
+  border-radius: var(--space-2);
+}
+
+.session-box .secondary-btn {
+  color: var(--color-primary);
+}
+
+/* 3. STATES */
+.session-box .secondary-btn:hover {
+  background-color: var(--bg-surface-mint);
+  color: var(--color-primary);
+  border-color: var(--border-color);
+}
+
+.session-box .btn:focus-visible {
+  outline: 3px solid var(--text-on-dark-muted);
+  outline-offset: 2px;
+}
+
+/* 4. RESPONSIVE */
+@media (max-width: 400px) {
+  .page-card,
+  .session-box {
+    padding: var(--space-3);
+  }
+
+  .session-box h2 {
+    font-size: 16px;
+  }
+
+  .session-box .btn-group {
+    gap: 6px;
+  }
+
+  .session-box .btn {
+    padding: 6px var(--space-2);
+    font-size: 11px;
+  }
+}
